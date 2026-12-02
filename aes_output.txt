@@ -1,0 +1,314 @@
+FIPS 197 (2001), Appendix B
+Key:             2b 7e 15 16 28 ae d2 a6 ab f7 15 88 09 cf 4f 3c
+Plaintext:       32 43 f6 a8 88 5a 30 8d 31 31 98 a2 e0 37 07 34
+
+Khóa vòng
+K0               2b 7e 15 16 28 ae d2 a6 ab f7 15 88 09 cf 4f 3c
+K1               a0 fa fe 17 88 54 2c b1 23 a3 39 39 2a 6c 76 05
+K2               f2 c2 95 f2 7a 96 b9 43 59 35 80 7a 73 59 f6 7f
+K3               3d 80 47 7d 47 16 fe 3e 1e 23 7e 44 6d 7a 88 3b
+K4               ef 44 a5 41 a8 52 5b 7f b6 71 25 3b db 0b ad 00
+K5               d4 d1 c6 f8 7c 83 9d 87 ca f2 b8 bc 11 f9 15 bc
+K6               6d 88 a3 7a 11 0b 3e fd db f9 86 41 ca 00 93 fd
+K7               4e 54 f7 0e 5f 5f c9 f3 84 a6 4f b2 4e a6 dc 4f
+K8               ea d2 73 21 b5 8d ba d2 31 2b f5 60 7f 8d 29 2f
+K9               ac 77 66 f3 19 fa dc 21 28 d1 29 41 57 5c 00 6e
+K10              d0 14 f9 a8 c9 ee 25 89 e1 3f 0c c8 b6 63 0c a6
+
+Mã hóa
+K0
+AddRoundKey      19 3d e3 be a0 f4 e2 2b 9a c6 8d 2a e9 f8 48 08
+
+Vòng 1 (K1)
+Start            19 3d e3 be a0 f4 e2 2b 9a c6 8d 2a e9 f8 48 08
+SubBytes         d4 27 11 ae e0 bf 98 f1 b8 b4 5d e5 1e 41 52 30
+ShiftRows        d4 bf 5d 30 e0 b4 52 ae b8 41 11 f1 1e 27 98 e5
+MixColumns       04 66 81 e5 e0 cb 19 9a 48 f8 d3 7a 28 06 26 4c
+AddRoundKey      a4 9c 7f f2 68 9f 35 2b 6b 5b ea 43 02 6a 50 49
+
+Vòng 2 (K2)
+Start            a4 9c 7f f2 68 9f 35 2b 6b 5b ea 43 02 6a 50 49
+SubBytes         49 de d2 89 45 db 96 f1 7f 39 87 1a 77 02 53 3b
+ShiftRows        49 db 87 3b 45 39 53 89 7f 02 d2 f1 77 de 96 1a
+MixColumns       58 4d ca f1 1b 4b 5a ac db e7 ca a8 1b 6b b0 e5
+AddRoundKey      aa 8f 5f 03 61 dd e3 ef 82 d2 4a d2 68 32 46 9a
+
+Vòng 3 (K3)
+Start            aa 8f 5f 03 61 dd e3 ef 82 d2 4a d2 68 32 46 9a
+SubBytes         ac 73 cf 7b ef c1 11 df 13 b5 d6 b5 45 23 5a b8
+ShiftRows        ac c1 d6 b8 ef b5 5a 7b 13 23 cf df 45 73 11 b5
+MixColumns       75 ec 09 93 20 0b 63 33 53 c0 cf 7c bb 25 d0 dc
+AddRoundKey      48 6c 4e ee 67 1d 9d 0d 4d e3 b1 38 d6 5f 58 e7
+
+Vòng 4 (K4)
+Start            48 6c 4e ee 67 1d 9d 0d 4d e3 b1 38 d6 5f 58 e7
+SubBytes         52 50 2f 28 85 a4 5e d7 e3 11 c8 07 f6 cf 6a 94
+ShiftRows        52 a4 c8 94 85 11 6a 28 e3 cf 2f d7 f6 50 5e 07
+MixColumns       0f d6 da a9 60 31 38 bf 6f c0 10 6b 5e b3 13 01
+AddRoundKey      e0 92 7f e8 c8 63 63 c0 d9 b1 35 50 85 b8 be 01
+
+Vòng 5 (K5)
+Start            e0 92 7f e8 c8 63 63 c0 d9 b1 35 50 85 b8 be 01
+SubBytes         e1 4f d2 9b e8 fb fb ba 35 c8 96 53 97 6c ae 7c
+ShiftRows        e1 fb 96 7c e8 c8 ae 9b 35 6c d2 ba 97 4f fb 53
+MixColumns       25 d1 a9 ad bd 11 d1 68 b6 3a 33 8e 4c 4c c0 b0
+AddRoundKey      f1 00 6f 55 c1 92 4c ef 7c c8 8b 32 5d b5 d5 0c
+
+Vòng 6 (K6)
+Start            f1 00 6f 55 c1 92 4c ef 7c c8 8b 32 5d b5 d5 0c
+SubBytes         a1 63 a8 fc 78 4f 29 df 10 e8 3d 23 4c d5 03 fe
+ShiftRows        a1 4f 3d fe 78 e8 03 fc 10 d5 a8 df 4c 63 29 23
+MixColumns       4b 86 8d 6d 2c 4a 89 80 33 9d f4 e8 37 d2 18 d8
+AddRoundKey      26 0e 2e 17 3d 41 b7 7d e8 64 72 a9 fd d2 8b 25
+
+Vòng 7 (K7)
+Start            26 0e 2e 17 3d 41 b7 7d e8 64 72 a9 fd d2 8b 25
+SubBytes         f7 ab 31 f0 27 83 a9 ff 9b 43 40 d3 54 b5 3d 3f
+ShiftRows        f7 83 40 3f 27 43 3d f0 9b b5 31 ff 54 ab a9 d3
+MixColumns       14 15 b5 bf 46 16 15 ec 27 46 56 d7 34 2a d8 43
+AddRoundKey      5a 41 42 b1 19 49 dc 1f a3 e0 19 65 7a 8c 04 0c
+
+Vòng 8 (K8)
+Start            5a 41 42 b1 19 49 dc 1f a3 e0 19 65 7a 8c 04 0c
+SubBytes         be 83 2c c8 d4 3b 86 c0 0a e1 d4 4d da 64 f2 fe
+ShiftRows        be 3b d4 fe d4 e1 f2 c8 0a 64 2c c0 da 83 86 4d
+MixColumns       00 51 2f d1 b1 c8 89 ff 54 76 6d cd fa 1b 99 ea
+AddRoundKey      ea 83 5c f0 04 45 33 2d 65 5d 98 ad 85 96 b0 c5
+
+Vòng 9 (K9)
+Start            ea 83 5c f0 04 45 33 2d 65 5d 98 ad 85 96 b0 c5
+SubBytes         87 ec 4a 8c f2 6e c3 d8 4d 4c 46 95 97 90 e7 a6
+ShiftRows        87 6e 46 a6 f2 4c e7 8c 4d 90 4a d8 97 ec c3 95
+MixColumns       47 37 94 ed 40 d4 e4 a5 a3 70 3a a6 4c 9f 42 bc
+AddRoundKey      eb 40 f2 1e 59 2e 38 84 8b a1 13 e7 1b c3 42 d2
+
+Vòng 10 (K10)
+Start            eb 40 f2 1e 59 2e 38 84 8b a1 13 e7 1b c3 42 d2
+SubBytes         e9 09 89 72 cb 31 07 5f 3d 32 7d 94 af 2e 2c b5
+ShiftRows        e9 31 7d b5 cb 32 2c 72 3d 2e 89 5f af 09 07 94
+AddRoundKey      39 25 84 1d 02 dc 09 fb dc 11 85 97 19 6a 0b 32
+Ciphertext:      39 25 84 1d 02 dc 09 fb dc 11 85 97 19 6a 0b 32
+
+Giải mã
+K10
+AddRoundKey      e9 31 7d b5 cb 32 2c 72 3d 2e 89 5f af 09 07 94
+
+Vòng 1 (K9)
+InvShiftRows     e9 09 89 72 cb 31 07 5f 3d 32 7d 94 af 2e 2c b5
+InvSubBytes      eb 40 f2 1e 59 2e 38 84 8b a1 13 e7 1b c3 42 d2
+AddRoundKey      47 37 94 ed 40 d4 e4 a5 a3 70 3a a6 4c 9f 42 bc
+InvMixColumns    87 6e 46 a6 f2 4c e7 8c 4d 90 4a d8 97 ec c3 95
+
+Vòng 2 (K8)
+InvShiftRows     87 ec 4a 8c f2 6e c3 d8 4d 4c 46 95 97 90 e7 a6
+InvSubBytes      ea 83 5c f0 04 45 33 2d 65 5d 98 ad 85 96 b0 c5
+AddRoundKey      00 51 2f d1 b1 c8 89 ff 54 76 6d cd fa 1b 99 ea
+InvMixColumns    be 3b d4 fe d4 e1 f2 c8 0a 64 2c c0 da 83 86 4d
+
+Vòng 3 (K7)
+InvShiftRows     be 83 2c c8 d4 3b 86 c0 0a e1 d4 4d da 64 f2 fe
+InvSubBytes      5a 41 42 b1 19 49 dc 1f a3 e0 19 65 7a 8c 04 0c
+AddRoundKey      14 15 b5 bf 46 16 15 ec 27 46 56 d7 34 2a d8 43
+InvMixColumns    f7 83 40 3f 27 43 3d f0 9b b5 31 ff 54 ab a9 d3
+
+Vòng 4 (K6)
+InvShiftRows     f7 ab 31 f0 27 83 a9 ff 9b 43 40 d3 54 b5 3d 3f
+InvSubBytes      26 0e 2e 17 3d 41 b7 7d e8 64 72 a9 fd d2 8b 25
+AddRoundKey      4b 86 8d 6d 2c 4a 89 80 33 9d f4 e8 37 d2 18 d8
+InvMixColumns    a1 4f 3d fe 78 e8 03 fc 10 d5 a8 df 4c 63 29 23
+
+Vòng 5 (K5)
+InvShiftRows     a1 63 a8 fc 78 4f 29 df 10 e8 3d 23 4c d5 03 fe
+InvSubBytes      f1 00 6f 55 c1 92 4c ef 7c c8 8b 32 5d b5 d5 0c
+AddRoundKey      25 d1 a9 ad bd 11 d1 68 b6 3a 33 8e 4c 4c c0 b0
+InvMixColumns    e1 fb 96 7c e8 c8 ae 9b 35 6c d2 ba 97 4f fb 53
+
+Vòng 6 (K4)
+InvShiftRows     e1 4f d2 9b e8 fb fb ba 35 c8 96 53 97 6c ae 7c
+InvSubBytes      e0 92 7f e8 c8 63 63 c0 d9 b1 35 50 85 b8 be 01
+AddRoundKey      0f d6 da a9 60 31 38 bf 6f c0 10 6b 5e b3 13 01
+InvMixColumns    52 a4 c8 94 85 11 6a 28 e3 cf 2f d7 f6 50 5e 07
+
+Vòng 7 (K3)
+InvShiftRows     52 50 2f 28 85 a4 5e d7 e3 11 c8 07 f6 cf 6a 94
+InvSubBytes      48 6c 4e ee 67 1d 9d 0d 4d e3 b1 38 d6 5f 58 e7
+AddRoundKey      75 ec 09 93 20 0b 63 33 53 c0 cf 7c bb 25 d0 dc
+InvMixColumns    ac c1 d6 b8 ef b5 5a 7b 13 23 cf df 45 73 11 b5
+
+Vòng 8 (K2)
+InvShiftRows     ac 73 cf 7b ef c1 11 df 13 b5 d6 b5 45 23 5a b8
+InvSubBytes      aa 8f 5f 03 61 dd e3 ef 82 d2 4a d2 68 32 46 9a
+AddRoundKey      58 4d ca f1 1b 4b 5a ac db e7 ca a8 1b 6b b0 e5
+InvMixColumns    49 db 87 3b 45 39 53 89 7f 02 d2 f1 77 de 96 1a
+
+Vòng 9 (K1)
+InvShiftRows     49 de d2 89 45 db 96 f1 7f 39 87 1a 77 02 53 3b
+InvSubBytes      a4 9c 7f f2 68 9f 35 2b 6b 5b ea 43 02 6a 50 49
+AddRoundKey      04 66 81 e5 e0 cb 19 9a 48 f8 d3 7a 28 06 26 4c
+InvMixColumns    d4 bf 5d 30 e0 b4 52 ae b8 41 11 f1 1e 27 98 e5
+
+Vòng 10 (K0)
+InvShiftRows     d4 27 11 ae e0 bf 98 f1 b8 b4 5d e5 1e 41 52 30
+InvSubBytes      19 3d e3 be a0 f4 e2 2b 9a c6 8d 2a e9 f8 48 08
+AddRoundKey      32 43 f6 a8 88 5a 30 8d 31 31 98 a2 e0 37 07 34
+Recovered:       32 43 f6 a8 88 5a 30 8d 31 31 98 a2 e0 37 07 34
+Giải mã khớp bản rõ: OK
+Khớp bản mã mẫu (3925841d02dc09fbdc118597196a0b32): OK
+
+FIPS 197 (2001), Appendix C.1
+Key:             00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f
+Plaintext:       00 11 22 33 44 55 66 77 88 99 aa bb cc dd ee ff
+
+Khóa vòng
+K0               00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f
+K1               d6 aa 74 fd d2 af 72 fa da a6 78 f1 d6 ab 76 fe
+K2               b6 92 cf 0b 64 3d bd f1 be 9b c5 00 68 30 b3 fe
+K3               b6 ff 74 4e d2 c2 c9 bf 6c 59 0c bf 04 69 bf 41
+K4               47 f7 f7 bc 95 35 3e 03 f9 6c 32 bc fd 05 8d fd
+K5               3c aa a3 e8 a9 9f 9d eb 50 f3 af 57 ad f6 22 aa
+K6               5e 39 0f 7d f7 a6 92 96 a7 55 3d c1 0a a3 1f 6b
+K7               14 f9 70 1a e3 5f e2 8c 44 0a df 4d 4e a9 c0 26
+K8               47 43 87 35 a4 1c 65 b9 e0 16 ba f4 ae bf 7a d2
+K9               54 99 32 d1 f0 85 57 68 10 93 ed 9c be 2c 97 4e
+K10              13 11 1d 7f e3 94 4a 17 f3 07 a7 8b 4d 2b 30 c5
+
+Mã hóa
+K0
+AddRoundKey      00 10 20 30 40 50 60 70 80 90 a0 b0 c0 d0 e0 f0
+
+Vòng 1 (K1)
+Start            00 10 20 30 40 50 60 70 80 90 a0 b0 c0 d0 e0 f0
+SubBytes         63 ca b7 04 09 53 d0 51 cd 60 e0 e7 ba 70 e1 8c
+ShiftRows        63 53 e0 8c 09 60 e1 04 cd 70 b7 51 ba ca d0 e7
+MixColumns       5f 72 64 15 57 f5 bc 92 f7 be 3b 29 1d b9 f9 1a
+AddRoundKey      89 d8 10 e8 85 5a ce 68 2d 18 43 d8 cb 12 8f e4
+
+Vòng 2 (K2)
+Start            89 d8 10 e8 85 5a ce 68 2d 18 43 d8 cb 12 8f e4
+SubBytes         a7 61 ca 9b 97 be 8b 45 d8 ad 1a 61 1f c9 73 69
+ShiftRows        a7 be 1a 69 97 ad 73 9b d8 c9 ca 45 1f 61 8b 61
+MixColumns       ff 87 96 84 31 d8 6a 51 64 51 51 fa 77 3a d0 09
+AddRoundKey      49 15 59 8f 55 e5 d7 a0 da ca 94 fa 1f 0a 63 f7
+
+Vòng 3 (K3)
+Start            49 15 59 8f 55 e5 d7 a0 da ca 94 fa 1f 0a 63 f7
+SubBytes         3b 59 cb 73 fc d9 0e e0 57 74 22 2d c0 67 fb 68
+ShiftRows        3b d9 22 68 fc 74 fb 73 57 67 cb e0 c0 59 0e 2d
+MixColumns       4c 9c 1e 66 f7 71 f0 76 2c 3f 86 8e 53 4d f2 56
+AddRoundKey      fa 63 6a 28 25 b3 39 c9 40 66 8a 31 57 24 4d 17
+
+Vòng 4 (K4)
+Start            fa 63 6a 28 25 b3 39 c9 40 66 8a 31 57 24 4d 17
+SubBytes         2d fb 02 34 3f 6d 12 dd 09 33 7e c7 5b 36 e3 f0
+ShiftRows        2d 6d 7e f0 3f 33 e3 34 09 36 02 dd 5b fb 12 c7
+MixColumns       63 85 b7 9f fc 53 8d f9 97 be 47 8e 75 47 d6 91
+AddRoundKey      24 72 40 23 69 66 b3 fa 6e d2 75 32 88 42 5b 6c
+
+Vòng 5 (K5)
+Start            24 72 40 23 69 66 b3 fa 6e d2 75 32 88 42 5b 6c
+SubBytes         36 40 09 26 f9 33 6d 2d 9f b5 9d 23 c4 2c 39 50
+ShiftRows        36 33 9d 50 f9 b5 39 26 9f 2c 09 2d c4 40 6d 23
+MixColumns       f4 bc d4 54 32 e5 54 d0 75 f1 d6 c5 1d d0 3b 3c
+AddRoundKey      c8 16 77 bc 9b 7a c9 3b 25 02 79 92 b0 26 19 96
+
+Vòng 6 (K6)
+Start            c8 16 77 bc 9b 7a c9 3b 25 02 79 92 b0 26 19 96
+SubBytes         e8 47 f5 65 14 da dd e2 3f 77 b6 4f e7 f7 d4 90
+ShiftRows        e8 da b6 90 14 77 d4 65 3f f7 f5 e2 e7 47 dd 4f
+MixColumns       98 16 ee 74 00 f8 7f 55 6b 2c 04 9c 8e 5a d0 36
+AddRoundKey      c6 2f e1 09 f7 5e ed c3 cc 79 39 5d 84 f9 cf 5d
+
+Vòng 7 (K7)
+Start            c6 2f e1 09 f7 5e ed c3 cc 79 39 5d 84 f9 cf 5d
+SubBytes         b4 15 f8 01 68 58 55 2e 4b b6 12 4c 5f 99 8a 4c
+ShiftRows        b4 58 12 4c 68 b6 8a 01 4b 99 f8 2e 5f 15 55 4c
+MixColumns       c5 7e 1c 15 9a 9b d2 86 f0 5f 4b e0 98 c6 34 39
+AddRoundKey      d1 87 6c 0f 79 c4 30 0a b4 55 94 ad d6 6f f4 1f
+
+Vòng 8 (K8)
+Start            d1 87 6c 0f 79 c4 30 0a b4 55 94 ad d6 6f f4 1f
+SubBytes         3e 17 50 76 b6 1c 04 67 8d fc 22 95 f6 a8 bf c0
+ShiftRows        3e 1c 22 c0 b6 fc bf 76 8d a8 50 67 f6 17 04 95
+MixColumns       ba a0 3d e7 a1 f9 b5 6e d5 51 2c ba 5f 41 4d 23
+AddRoundKey      fd e3 ba d2 05 e5 d0 d7 35 47 96 4e f1 fe 37 f1
+
+Vòng 9 (K9)
+Start            fd e3 ba d2 05 e5 d0 d7 35 47 96 4e f1 fe 37 f1
+SubBytes         54 11 f4 b5 6b d9 70 0e 96 a0 90 2f a1 bb 9a a1
+ShiftRows        54 d9 90 a1 6b a0 9a b5 96 bb f4 0e a1 11 70 2f
+MixColumns       e9 f7 4e ec 02 30 20 f6 1b f2 cc f2 35 3c 21 c7
+AddRoundKey      bd 6e 7c 3d f2 b5 77 9e 0b 61 21 6e 8b 10 b6 89
+
+Vòng 10 (K10)
+Start            bd 6e 7c 3d f2 b5 77 9e 0b 61 21 6e 8b 10 b6 89
+SubBytes         7a 9f 10 27 89 d5 f5 0b 2b ef fd 9f 3d ca 4e a7
+ShiftRows        7a d5 fd a7 89 ef 4e 27 2b ca 10 0b 3d 9f f5 9f
+AddRoundKey      69 c4 e0 d8 6a 7b 04 30 d8 cd b7 80 70 b4 c5 5a
+Ciphertext:      69 c4 e0 d8 6a 7b 04 30 d8 cd b7 80 70 b4 c5 5a
+
+Giải mã
+K10
+AddRoundKey      7a d5 fd a7 89 ef 4e 27 2b ca 10 0b 3d 9f f5 9f
+
+Vòng 1 (K9)
+InvShiftRows     7a 9f 10 27 89 d5 f5 0b 2b ef fd 9f 3d ca 4e a7
+InvSubBytes      bd 6e 7c 3d f2 b5 77 9e 0b 61 21 6e 8b 10 b6 89
+AddRoundKey      e9 f7 4e ec 02 30 20 f6 1b f2 cc f2 35 3c 21 c7
+InvMixColumns    54 d9 90 a1 6b a0 9a b5 96 bb f4 0e a1 11 70 2f
+
+Vòng 2 (K8)
+InvShiftRows     54 11 f4 b5 6b d9 70 0e 96 a0 90 2f a1 bb 9a a1
+InvSubBytes      fd e3 ba d2 05 e5 d0 d7 35 47 96 4e f1 fe 37 f1
+AddRoundKey      ba a0 3d e7 a1 f9 b5 6e d5 51 2c ba 5f 41 4d 23
+InvMixColumns    3e 1c 22 c0 b6 fc bf 76 8d a8 50 67 f6 17 04 95
+
+Vòng 3 (K7)
+InvShiftRows     3e 17 50 76 b6 1c 04 67 8d fc 22 95 f6 a8 bf c0
+InvSubBytes      d1 87 6c 0f 79 c4 30 0a b4 55 94 ad d6 6f f4 1f
+AddRoundKey      c5 7e 1c 15 9a 9b d2 86 f0 5f 4b e0 98 c6 34 39
+InvMixColumns    b4 58 12 4c 68 b6 8a 01 4b 99 f8 2e 5f 15 55 4c
+
+Vòng 4 (K6)
+InvShiftRows     b4 15 f8 01 68 58 55 2e 4b b6 12 4c 5f 99 8a 4c
+InvSubBytes      c6 2f e1 09 f7 5e ed c3 cc 79 39 5d 84 f9 cf 5d
+AddRoundKey      98 16 ee 74 00 f8 7f 55 6b 2c 04 9c 8e 5a d0 36
+InvMixColumns    e8 da b6 90 14 77 d4 65 3f f7 f5 e2 e7 47 dd 4f
+
+Vòng 5 (K5)
+InvShiftRows     e8 47 f5 65 14 da dd e2 3f 77 b6 4f e7 f7 d4 90
+InvSubBytes      c8 16 77 bc 9b 7a c9 3b 25 02 79 92 b0 26 19 96
+AddRoundKey      f4 bc d4 54 32 e5 54 d0 75 f1 d6 c5 1d d0 3b 3c
+InvMixColumns    36 33 9d 50 f9 b5 39 26 9f 2c 09 2d c4 40 6d 23
+
+Vòng 6 (K4)
+InvShiftRows     36 40 09 26 f9 33 6d 2d 9f b5 9d 23 c4 2c 39 50
+InvSubBytes      24 72 40 23 69 66 b3 fa 6e d2 75 32 88 42 5b 6c
+AddRoundKey      63 85 b7 9f fc 53 8d f9 97 be 47 8e 75 47 d6 91
+InvMixColumns    2d 6d 7e f0 3f 33 e3 34 09 36 02 dd 5b fb 12 c7
+
+Vòng 7 (K3)
+InvShiftRows     2d fb 02 34 3f 6d 12 dd 09 33 7e c7 5b 36 e3 f0
+InvSubBytes      fa 63 6a 28 25 b3 39 c9 40 66 8a 31 57 24 4d 17
+AddRoundKey      4c 9c 1e 66 f7 71 f0 76 2c 3f 86 8e 53 4d f2 56
+InvMixColumns    3b d9 22 68 fc 74 fb 73 57 67 cb e0 c0 59 0e 2d
+
+Vòng 8 (K2)
+InvShiftRows     3b 59 cb 73 fc d9 0e e0 57 74 22 2d c0 67 fb 68
+InvSubBytes      49 15 59 8f 55 e5 d7 a0 da ca 94 fa 1f 0a 63 f7
+AddRoundKey      ff 87 96 84 31 d8 6a 51 64 51 51 fa 77 3a d0 09
+InvMixColumns    a7 be 1a 69 97 ad 73 9b d8 c9 ca 45 1f 61 8b 61
+
+Vòng 9 (K1)
+InvShiftRows     a7 61 ca 9b 97 be 8b 45 d8 ad 1a 61 1f c9 73 69
+InvSubBytes      89 d8 10 e8 85 5a ce 68 2d 18 43 d8 cb 12 8f e4
+AddRoundKey      5f 72 64 15 57 f5 bc 92 f7 be 3b 29 1d b9 f9 1a
+InvMixColumns    63 53 e0 8c 09 60 e1 04 cd 70 b7 51 ba ca d0 e7
+
+Vòng 10 (K0)
+InvShiftRows     63 ca b7 04 09 53 d0 51 cd 60 e0 e7 ba 70 e1 8c
+InvSubBytes      00 10 20 30 40 50 60 70 80 90 a0 b0 c0 d0 e0 f0
+AddRoundKey      00 11 22 33 44 55 66 77 88 99 aa bb cc dd ee ff
+Recovered:       00 11 22 33 44 55 66 77 88 99 aa bb cc dd ee ff
+Giải mã khớp bản rõ: OK
+Khớp bản mã mẫu (69c4e0d86a7b0430d8cdb78070b4c55a): OK
+
